@@ -1,0 +1,35 @@
+<script setup lang="ts">
+import type { Product } from '../types/product'
+import { cart } from '../store/cart'
+
+const props = defineProps<{ product: Product }>()
+
+function addToCart(product: Product) {
+  console.log("Added to cart:", product)
+  cart.add(product)
+}
+</script>
+
+<template>
+  
+  <div class="border p-4 rounded shadow hover:scale-105 transition">
+    <img :src="product.thumbnail || 'https://via.placeholder.com/150'" class="w-full h-40 object-cover" />
+    
+    <h2 class="font-bold">{{ props.product.title }}</h2>
+    <p>${{ props.product.price }}</p>
+
+    <button 
+      @click="addToCart(props.product)" 
+      class="bg-green-500 text-white p-2 mt-2"
+    >
+      Add to Cart
+    </button>
+
+    <router-link 
+      :to="'/product/' + props.product.id" 
+      class="text-blue-500"
+    >
+      View Details
+    </router-link>
+  </div>
+</template>
