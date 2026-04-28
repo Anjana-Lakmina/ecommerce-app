@@ -13,7 +13,7 @@ const products = ref<Product[]>([])
 const search = ref("")
 
 onMounted(async () => {
-  const res = await fetch('https://dummyjson.com/products?limit=200')
+  const res = await fetch('https://dummyjson.com/products?limit=100')
   const data = await res.json()
   products.value = data.products
 })

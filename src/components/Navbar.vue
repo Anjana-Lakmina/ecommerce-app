@@ -19,7 +19,7 @@ function toggleDark() {
   <nav class="bg-blue-500 text-white p-4 flex justify-between items-center">
 
     <!-- Left -->
-    <h1 class="font-bold text-lg">E-Commerce</h1>
+    <h1 class="font-bold text-lg">E-Commerce-App</h1>
 
     <!-- Right -->
     <div class="flex items-center gap-4">

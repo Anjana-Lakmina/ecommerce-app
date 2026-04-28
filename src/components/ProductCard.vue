@@ -20,7 +20,7 @@ function addToCart(product: Product) {
 
     <button 
       @click="addToCart(props.product)" 
-      class="bg-green-500 text-white p-2 mt-2"
+      class="bg-blue-500 text-white p-2 mt-2"
     >
       Add to Cart
     </button>
